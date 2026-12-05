@@ -4,6 +4,7 @@
 
 1. **[REST API — Restful-Booker](./REST%20API%20%E2%80%94%20Restful-Booker)** — тестирование API с помощью Postman, Test IT и Kaiten.
 2. **[Make Love Pizza](./Make%20Love%20Pizza)** — функциональное тестирование веб-приложения.
+3. **[Практика SQL (MySQL)](SQL%20Practice)** — написание SQL-запросов на выборку и фильтрацию данных в реляционной БД Sakila (SQLtest.online).
 
 Все детали, тест-кейсы, коллекции и баг-репорты находятся внутри соответствующих папок.
 
